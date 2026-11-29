@@ -1,0 +1,66 @@
+{
+  "version": "evidence-review-20261129-v2",
+  "language": "fa",
+  "sources": [
+    {
+      "id": "ilo-green-2023",
+      "title": "Green Business Guide",
+      "publisher": "ILO",
+      "url": "https://www.ilo.org/publications/green-business-guide",
+      "kind": "practical guide",
+      "summary": "راهنمای ورود ملاحظات محیط‌زیستی به تصمیم‌های کسب‌وکار؛ هم در خود محصول و هم در شیوهٔ تولید و ارائه.",
+      "application": "برای ایده یک اقدام مشخص کاهش مصرف، پسماند یا آسیب انتخاب کن؛ هزینه و اثر آن را جدا بسنج.",
+      "limit": "سبزبودن، تقاضا یا سودآوری این ایده را اثبات نمی‌کند.",
+      "reviewedAt": "2026-11-29",
+      "rights": "Original MARAZAWA synthesis; link to source, no republication of full text."
+    },
+    {
+      "id": "strategyzer-hypotheses",
+      "title": "Formulating Strong Hypotheses",
+      "publisher": "Strategyzer",
+      "url": "https://www.strategyzer.com/library/mastering-business-testing-formulating-strong-hypotheses",
+      "kind": "practitioner method",
+      "summary": "فرض کسب‌وکار باید مشخص، قابل آزمون و دربارهٔ یک موضوع باشد؛ مهم‌ترین فرض پرریسک زودتر آزموده شود.",
+      "application": "سه آزمون کوچک با مخاطب، روش، معیار پیشنهادی و تصمیم ادامه یا اصلاح بنویس.",
+      "limit": "آستانه‌های آزمون، پیشنهاد مارازاوا هستند؛ نتیجهٔ واقعی پژوهش یا فروش نیستند.",
+      "reviewedAt": "2026-11-29",
+      "rights": "Original MARAZAWA synthesis; link to source, no republication of full text."
+    },
+    {
+      "id": "worldbank-practices",
+      "title": "Business Practices in Small Firms in Developing Countries",
+      "publisher": "World Bank / McKenzie and Woodruff",
+      "url": "https://microdata.worldbank.org/index.php/catalog/2558/study-description",
+      "kind": "research dataset and study documentation",
+      "summary": "پژوهش شیوه‌های بازاریابی، موجودی، ثبت هزینه‌ها و برنامه‌ریزی مالی را در بنگاه‌های کوچک بررسی کرده است؛ نمونه‌ها یکسان و نمایندهٔ همهٔ کشورها نیستند.",
+      "application": "برای ثبت فروش، هزینه، موجودی یا ظرفیت خدمت و مرور هفتگی آن یک روش ساده پیشنهاد بده.",
+      "limit": "ارتباط آماری را تضمین موفقیت یا نتیجهٔ علّی برای یک فرد در ایران معرفی نکن.",
+      "reviewedAt": "2026-11-29",
+      "rights": "Original MARAZAWA synthesis; link to source, no republication of full text."
+    },
+    {
+      "id": "undp-impact",
+      "title": "SDG Impact Standards for Enterprises",
+      "publisher": "UNDP",
+      "url": "https://www.undp.org/policy-centre/seoul/publications/korean-version-sdg-impact-standards-enterprises",
+      "kind": "management standards overview",
+      "summary": "پایداری باید در تصمیم‌گیری داخلی حضور داشته باشد؛ آثار مثبت و منفیِ مهم فعالیت هر دو دیده شوند.",
+      "application": "یک اثر مستقیم، گروه ذی‌نفع، شاخص محلی و یک پیامد منفی احتمالی را مشخص کن.",
+      "limit": "این صفحه معرفی رسمی استاندارد و نسخهٔ کره‌ای است؛ استفاده از روش به معنی گواهی یا تأیید UNDP نیست.",
+      "reviewedAt": "2026-11-29",
+      "rights": "Original MARAZAWA synthesis; link to source, no republication of full text."
+    },
+    {
+      "id": "oecd-sme-growth",
+      "title": "SME financing, business conditions and growth",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/topics/sub-issues/sme-financing-business-conditions-and-growth.html",
+      "kind": "policy overview",
+      "summary": "دسترسی بنگاه‌های کوچک به بازار، مهارت، فناوری و منابع مالی در رشد و بهره‌وری اهمیت دارد؛ شرایط و ظرفیت بنگاه‌ها متفاوت است.",
+      "application": "گلوگاه واقعی منابع یا بازار را پیش از پیشنهاد وام، استخدام یا تبلیغات بیشتر مشخص کن.",
+      "limit": "میانگین خارجی را نرخ سود ایران یا وعدهٔ دسترسی به تسهیلات فرض نکن.",
+      "reviewedAt": "2026-11-29",
+      "rights": "Original MARAZAWA synthesis; link to source, no republication of full text."
+    }
+  ]
+}
