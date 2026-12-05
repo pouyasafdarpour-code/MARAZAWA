@@ -1,0 +1,28 @@
+# People × Places — primary-source library for MARAZAWA
+
+Reviewed: 5 December 2026. Purpose: support the Entrepreneurship Factory method with traceable sources and bounded implementation. These are references, not endorsements, certifications or datasets proving impact in Iran.
+
+| Primary source | Evidence and applicable idea | Implementation in this release | Limits |
+|---|---|---|---|
+| [OECD, Entrepreneurial Ecosystem Diagnostics](https://www.oecd.org/en/publications/entrepreneurial-ecosystem-diagnostics_7096961f-en.html), 2 June 2025, DOI 10.1787/7096961f-en | Diagnostic framework considers ecosystem inputs, outputs and variation; domains include institutions, culture, networks, infrastructure, markets, finance, knowledge, talent, leadership and intermediate services. | Individual engine asks for the binding constraint and a feasible action with local verification. | OECD-country diagnostic comparisons do not supply a valid score for an Iranian person, village or MARAZAWA. No source statistics are converted to sales promises. |
+| [OECD, Rural Innovation Pathways](https://www.oecd.org/en/publications/rural-innovation-pathways_c86de0f4-en.html), 25 November 2025, DOI 10.1787/c86de0f4-en | Rural innovation can involve adaptation, people, networks and place-specific processes beyond formal R&D. | Place engine starts from existing activity, skills and service access; no compulsory new building or urban template. | Comparative survey/case evidence is not a site investigation. Specific climate, safety and operating assumptions require local evidence. |
+| [ILO, Local Economic Development](https://www.ilo.org/ilo-department-sustainable-enterprises-productivity-and-just-transition/areas-work/local-economic-development-led), live programme page | Local stakeholders, territorial assets, dialogue and decent-work objectives inform bottom-up development. | Report next action names community representatives, operator and facilitator; records need evidence and less-heard groups. | A generated action list does not constitute stakeholder participation, decent-work compliance or job creation. |
+| [World Bank, Community and Local Development](https://www.worldbank.org/ext/en/topic/social-development/community-and-local-development), live topic page | Community control over planning, resources and implementation needs transparent rules and technical support. | Separate priority selection, operating responsibility and maintenance resources; proposals remain subject to review before commitments. | No automatic funding, eligibility or transfer of decision rights is created by a diagram. Global programme results are not MARAZAWA results. |
+| [IFLA–UNESCO Public Library Manifesto 2022](https://www.ifla.org/public-library-manifesto/), 2022 update | Public-library roles include education, culture, information and access to knowledge. | Education/culture priorities retain independent human value; Chahook and Gerav are not forced into cash-revenue claims. | Does not certify either library. Access, content rights, safeguarding and actual service quality require operating evidence. |
+| [OECD Entrepreneurial Ecosystems programme](https://www.oecd.org/en/about/programmes/entrepreneurial-ecosystems.html), live programme page | Context for interacting actors, conditions and tailored diagnostic approaches. | Vocabulary and research context; cross-reference for the diagnostic publication above. | Context page, not an additional causal evaluation or independent verification of the product. |
+
+## Engine policy mapping
+
+**Individual:** need → reachable buyer → offer → delivery capacity → costs → affordable test. Diagnose the binding constraint; do not treat a generated website as demand evidence or community benefit as cash income. Preserve missing data and unit economics.
+
+**Place:** needs and assets → priority → service/operator → space if needed → maintenance/resources → measurable service indicators. A livelihood priority receives a productive/value-chain lens; education, culture and social priorities receive an access/quality/continuity lens; mixed priorities remain distinct. Unknown priorities remain unresolved.
+
+The rules are integrated in `MzBusinessKnowledge` editorial policy and `MzRuralDecision::opportunityLens`, plus a report action and method paragraph. Existing scoring, capital gaps and operating balances remain intact. This is a bounded method extension; no claim that the full publications were ingested, licensed for redistribution or turned into a validated economic simulator.
+
+## Rights and evidence hygiene
+
+Store links, metadata and original summaries rather than full copyrighted works. A linked open page is not automatically licensed for bulk reproduction, training or commercial redistribution. Check each original licence before downloading datasets or incorporating substantial material. Do not copy private customer evidence into this public library. Model assumptions, source-supported statements and field observations must remain distinguishable.
+
+## Update practice
+
+For any new rule, record the primary source, date reviewed, precise decision it changes, its limits and a regression check. Prefer an actionable diagnosis over a growing list of impressive names. Publish measured outcomes only with their date, denominator, method and permission. Revisit these references before a new regulated, financial, safety-critical or funding claim.
