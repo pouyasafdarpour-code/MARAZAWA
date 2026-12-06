@@ -1,0 +1,196 @@
+{
+  "version": "2026-12-07",
+  "reviewPolicy": "External terms and fees must be rechecked before registration or a paid action. Links are options, not partners, customers or connected APIs.",
+  "channels": [
+    {
+      "id": "karlancer",
+      "name": "کارلنسر",
+      "kinds": [
+        "architecture",
+        "design",
+        "code",
+        "content",
+        "photo"
+      ],
+      "audience": "کارفرمای دارای پروژه یا نیاز به خدمت مشخص",
+      "type": "freelance",
+      "source": "https://www.karlancer.com/plans",
+      "entry": "حساب، پروفایل، نمونه‌کار و پیشنهاد متناسب با پروژه؛ شرایط هویتی و برداشت را در پلتفرم بررسی کن.",
+      "fees": "صفحهٔ رسمی پلن معمولی رایگان با ۱۰ توکن ماهانه و کمیسیون ۱۰٪ نشان می‌دهد؛ پلن‌های دیگر ۹٪ و ۸٪ دارند. پیش از اقدام دوباره بررسی شود.",
+      "technical": "امکان پاسخ‌گویی، دامنه و زمان تحویل روشن",
+      "legal": "شرایط قرارداد و حقوق اثر را پیش از پذیرش بخوان؛ ضوابط سن/برداشت این بررسی مستقلاً تأیید نشده است.",
+      "registration": "از صفحهٔ رسمی، پلن و شرایط را ببین؛ پروفایل و یک نمونهٔ مرتبط آماده کن.",
+      "checked": "2026-12-07",
+      "status": "official_plans_reviewed",
+      "minimumAge": null,
+      "api": "not_verified_not_connected",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "basalam",
+      "name": "باسلام",
+      "kinds": [
+        "food",
+        "local",
+        "goods",
+        "crafts"
+      ],
+      "audience": "خریدار محصول قابل عرضه و تحویل",
+      "type": "product-market",
+      "source": "https://basalam.com/about/terms-of-use",
+      "entry": "شرایط رسمی حساب حقیقی حداقل ۱۸ سال و شمارهٔ همراه معتبر به نام کاربر را بیان می‌کند؛ محصول باید مجاز باشد.",
+      "fees": "کارمزد دستهٔ محصول و هزینهٔ ارسال باید در شرایط روز و پنل بررسی شوند؛ این نسخه نرخ تأییدشدهٔ دسته‌ای ندارد.",
+      "technical": "عکس، شرح، قیمت، موجودی و شیوهٔ تحویل را آماده کن.",
+      "legal": "ضوابط دسته، حقوق مصرف‌کننده، مالیات و مجوز احتمالی محصول بررسی شوند.",
+      "registration": "پس از خواندن شرایط، مسیر رسمی ایجاد غرفه را خودت طی کن؛ ثبت خودکار انجام نمی‌دهیم.",
+      "checked": "2026-12-07",
+      "status": "official_terms_reviewed",
+      "minimumAge": 18,
+      "api": "not_verified_not_connected",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "torob",
+      "name": "ترب",
+      "kinds": [
+        "goods",
+        "local",
+        "crafts"
+      ],
+      "audience": "خریدار در حال مقایسهٔ محصول و فروشگاه",
+      "type": "shop-discovery",
+      "source": "https://torob.com/sell/",
+      "entry": "برای فروشگاه آمادهٔ عرضه؛ شرایط پذیرش روز را در صفحهٔ رسمی ثبت فروشگاه بررسی کن.",
+      "fees": "تعرفه و شرایط روز در این بررسی تأیید نشد؛ رایگان فرض نکن.",
+      "technical": "قیمت و موجودی قابل اتکا، توان تحویل و زیرساخت واقعی سفارش لازم است؛ سایت معرفی به‌تنهایی کافی نیست.",
+      "legal": "پذیرش فروشگاه، مجوزها و الزامات آن باید مستقیماً بررسی شوند.",
+      "registration": "ثبت‌نام رسمی فروشگاه؛ فقط بعد از بررسی پیش‌نیازهای خودت.",
+      "checked": "2026-12-07",
+      "status": "official_entry_found_terms_pending",
+      "requiresOperatingShop": true,
+      "api": "not_verified_not_connected",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "divar",
+      "name": "دیوار",
+      "kinds": [
+        "goods",
+        "photo",
+        "local",
+        "services"
+      ],
+      "audience": "خریدار یا متقاضی محلی در دستهٔ مجاز",
+      "type": "classified",
+      "source": "https://divar.ir/help",
+      "entry": "دسته، شهر، شرایط هویت و ضوابط آگهی باید در راهنمای رسمی بررسی شوند.",
+      "fees": "هزینهٔ آگهی و خدمات ترویج به شرایط روز وابسته است؛ در این بررسی تأیید نشد.",
+      "technical": "عکس و توضیح دقیق، قیمت و مسیر تماس امن",
+      "legal": "مجازبودن دسته و معامله، حقوق اشخاص و ایمنی تماس بررسی شوند.",
+      "registration": "آگهی فقط به انتخاب و اقدام خودت؛ انتشار یا پیام انبوه خودکار نداریم.",
+      "checked": "2026-12-07",
+      "status": "official_site_seen_help_not_verified",
+      "automaticRecommendation": false,
+      "api": "not_verified_not_connected",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "direct-consent",
+      "name": "ارتباط مستقیمِ با رضایت",
+      "kinds": [
+        "architecture",
+        "design",
+        "code",
+        "content",
+        "photo",
+        "food",
+        "local",
+        "goods",
+        "crafts",
+        "education",
+        "services"
+      ],
+      "audience": "سه نفر یا کسب‌وکار مرتبط که حاضرند دربارهٔ نیازشان حرف بزنند",
+      "type": "owned-test",
+      "source": null,
+      "entry": "اول اجازهٔ گفت‌وگو بگیر؛ فهرست شمارهٔ غریبه‌ها تهیه نکن.",
+      "fees": "هزینهٔ زمان، نمونه و رفت‌وآمد را خودت ثبت کن؛ رایگان‌بودن کل مسیر فرض نشده است.",
+      "technical": "یک نمونهٔ کوچک و پیشنهاد قابل تحویل",
+      "legal": "توافق، حریم خصوصی و مجوز فعالیت متناسب با خدمت",
+      "registration": "یک درخواست گفت‌وگوی کوتاه و روشن؛ نه ارسال انبوه.",
+      "checked": "2026-12-07",
+      "status": "planning_route_not_verified_demand",
+      "api": "none",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "local-shop",
+      "name": "فروشگاه یا مجموعهٔ مرتبط در محل",
+      "kinds": [
+        "food",
+        "local",
+        "goods",
+        "crafts",
+        "photo",
+        "design",
+        "architecture",
+        "education"
+      ],
+      "audience": "مسئول مجموعه‌ای با نیاز مرتبط؛ هنوز مشتری تأییدشده‌ای معرفی نشده است",
+      "type": "local-test",
+      "source": null,
+      "entry": "یک مجموعهٔ مرتبط را خودت انتخاب کن و اجازهٔ ارائهٔ نمونه بگیر.",
+      "fees": "کمیسیون، نمونه و تسویه باید قبل از همکاری توافق شوند؛ نرخ معلوم نیست.",
+      "technical": "توان تحویل، کیفیت و قیمت روشن",
+      "legal": "مجوز لازم و قرارداد همکاری متناسب با فعالیت",
+      "registration": "پیشنهاد همکاری کوتاه و قابل رد؛ بدون ادعای همکاری مارازاوا با آن مجموعه.",
+      "checked": "2026-12-07",
+      "status": "planning_route_not_verified_demand",
+      "api": "none",
+      "commercialPartnership": "none"
+    },
+    {
+      "id": "existing-audience",
+      "name": "مخاطبان فعلی خودت",
+      "kinds": [
+        "architecture",
+        "design",
+        "code",
+        "content",
+        "photo",
+        "food",
+        "local",
+        "goods",
+        "crafts",
+        "education",
+        "services"
+      ],
+      "audience": "افرادی که از قبل و با رضایت با کار تو در ارتباط‌اند",
+      "type": "owned-test",
+      "source": null,
+      "entry": "فقط اگر واقعاً کانال و مخاطب فعلی داری؛ برای گفت‌وگو یا معرفی اجازه بگیر.",
+      "fees": "هزینهٔ زمان و تهیهٔ نمونه را ثبت کن؛ تبلیغ پولی در این نسخه خودکار انجام نمی‌شود.",
+      "technical": "یک پیشنهاد روشن و نمونهٔ قابل تحویل",
+      "legal": "رعایت رضایت ارتباط، حقوق اثر و ضوابط فعالیت",
+      "registration": "در کانال خودت و با رعایت قواعد آن؛ نه ارسال انبوه.",
+      "checked": "2026-12-07",
+      "status": "planning_route_not_verified_demand",
+      "requiresExistingAudience": true,
+      "api": "none",
+      "commercialPartnership": "none"
+    }
+  ],
+  "notYetRecommended": [
+    {
+      "name": "پونیشا",
+      "reason": "وضعیت و شرایط روز از منبع رسمی در این دور تأیید نشد؛ خودکار پیشنهاد نمی‌شود."
+    }
+  ],
+  "competitorReference": {
+    "name": "Shopify First Sale",
+    "source": "https://www.shopify.com/first-sale",
+    "checked": "2026-12-07",
+    "finding": "برنامهٔ رسمی ایده، محصول، فروشگاه و بازاریابی پیش از اولین فروش را پوشش می‌دهد؛ کمک به اولین فروش به‌تنهایی بی‌رقیب نیست.",
+    "limit": "این منبع دلیل امکان استفاده یا پرداخت از ایران و دلیل موفقیت مدل مارازاوا نیست."
+  }
+}
