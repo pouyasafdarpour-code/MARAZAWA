@@ -1,0 +1,9 @@
+.venv/
+.models/
+.downloads/
+assets/
+review*/
+renders/
+*.log
+*.zip
+__pycache__/

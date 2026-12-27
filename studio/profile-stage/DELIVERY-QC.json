@@ -1,0 +1,15 @@
+{
+  "file": "MARAZAWA-V8-REFERENCE-STAGE.mp4",
+  "duration": "15.208333",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": "24/1",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "bytes": 7434164,
+  "sha256": "5503308e4304421abbac390dbb7cda42c7f0609a58a7e23352d73a7c2e17c619",
+  "decode_errors": 0,
+  "type": "Reference footage re-composite with Marazawa stage and condensed supplied voice; not an original actor performance."
+}
