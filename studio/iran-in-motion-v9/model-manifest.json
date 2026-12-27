@@ -1,0 +1,14 @@
+[
+  {
+    "name": "pose.onnx",
+    "sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f"
+  },
+  {
+    "name": "pphumanseg.onnx",
+    "sha256": "552d8a984054e59b5d773d24b9b12022b22046ceb2bbc4c9aaeaceb36a9ddf24"
+  },
+  {
+    "name": "yunet.onnx",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  }
+]

@@ -16,3 +16,5 @@ Preserve actual performance timing. Move graphic objects to the performer's touc
 Use deterministic timelines. Avoid overlapping tweens on the same transform property. Render a short motion sample to detect matte flicker; screenshots alone cannot validate temporal edges.
 
 Keep local models, environments and raw reference footage outside the Git commit. Record the model and exact dependency versions in the local production manifest.
+
+When changing wardrobe, inspect turns and close-ups as a sequence. A photoreal costume reference is not evidence of a temporally coherent garment replacement. Pose-warped patches can create detached scarf edges, rigid folds or false occlusions. Label those outputs as experiments and report remaining defects; do not describe them as finished production wardrobe.

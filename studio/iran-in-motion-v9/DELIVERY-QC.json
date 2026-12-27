@@ -1,0 +1,16 @@
+{
+  "file": "MARAZAWA-V9-IRAN-IN-MOTION.mp4",
+  "duration": "15.208333",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": "24/1",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "bytes": 8615649,
+  "sha256": "f5176dad3a0f10ea4c421eeba7f876934738fa8671d4f10dce195404741a49e2",
+  "decode_errors": 0,
+  "type": "V9: experimental tracked wardrobe over supplied footage, light-to-field causality, hand-projected Iran outline.",
+  "wardrobe_status": "Prototype; geometric garment edges require visual review and can be imperfect in turns."
+}
