@@ -1,0 +1,36 @@
+{
+  "version": "V10",
+  "duration": 15.2,
+  "fps": 30,
+  "character": "Original continuous SVG character with integrated garment and inverse kinematics; no raster wardrobe or segmented footage.",
+  "beats": [
+    [
+      0,
+      "Jump out of avatar"
+    ],
+    [
+      2.85,
+      "Throw connected light strand"
+    ],
+    [
+      3.25,
+      "Lights become skill, interest and idea fields"
+    ],
+    [
+      5.7,
+      "Fields become Marazawa deliverables"
+    ],
+    [
+      8.3,
+      "Launch or marketplace choices"
+    ],
+    [
+      10.6,
+      "Pen follows exact Iran outline"
+    ],
+    [
+      12.7,
+      "Bio CTA and clean final hold"
+    ]
+  ]
+}

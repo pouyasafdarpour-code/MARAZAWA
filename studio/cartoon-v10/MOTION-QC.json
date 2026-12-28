@@ -1,0 +1,24 @@
+{
+  "checkedTimes": [
+    0,
+    0.5,
+    1.4,
+    2.4,
+    2.85,
+    3.8,
+    6.5,
+    9.5,
+    10,
+    10.5,
+    11,
+    11.8,
+    12.4,
+    14.4
+  ],
+  "identicalRepeatedFrame": true,
+  "characterNodes": 1,
+  "photographicNodes": 0,
+  "characterPathCount": 49,
+  "jointEndpointMaxErrorPixels": 0.000008690357359050397,
+  "allTransformsFinite": true
+}
